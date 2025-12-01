@@ -1,0 +1,3 @@
+Hello there!
+
+Have fun learning terraform :)
